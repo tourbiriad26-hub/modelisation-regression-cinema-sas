@@ -1,0 +1,14 @@
+# Visual Studio / SSIS
+.vs/
+obj/
+*.user
+*.suo
+# Python
+__pycache__/
+.ipynb_checkpoints/
+*.pyc
+# Office
+~$*
+# Système
+Thumbs.db
+.DS_Store
